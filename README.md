@@ -1,5 +1,5 @@
 <h1 align="center">Hi, I'm Amy Lau 👋 🇭🇰 | 📍🇯🇵 Tokyo</h1>
-<h3 align="center">Frontend-leaning full-stack engineer · React, TypeScript, design systems</h3>
+<h3 align="center">Software engineer · React, TypeScript, design systems</h3>
 
 <p align="center">
   I build clean, accessible web apps and the tooling around them, so the next one is quicker to ship.
@@ -13,6 +13,7 @@
 - 🔔 **[react-fcm-playground](https://github.com/tyalau/react-fcm-playground)** – a Firebase Cloud Messaging demo ([live](https://react-fcm-playground.web.app/)) that consumes the shared configs and workflows from engineering-hub.
 - 🌐 **[tyalau.github.io](https://tyalau.github.io/)** – my site, built with Next.js and Material UI, with content in Sanity.
 - ⚙️ **[.github](https://github.com/tyalau/.github)** – the reusable workflows, Claude rules and skills that my repos share.
+- 🏔️ **[snow-card](https://github.com/tyalau/snow-card)** – an hourly job that scores 16 Japanese ski resorts from Open-Meteo data and publishes animated SVG snow report cards (the one below is live).
 
 ## How I work
 
@@ -42,6 +43,14 @@ Also: Radix UI, Storybook, Turborepo, Changesets, Claude Code.
 - 📚 I read regularly. Book recommendations welcome.
 - 🏂 I snowboard, which is also how I stay in shape for the one season I leave the house.
 - 🎶 Proudly indoor: my only outdoor plans are music festivals and ski resorts.
+
+<p align="center">
+  <a href="https://github.com/tyalau/snow-card">
+    <img src="https://tyalau.github.io/snow-card/snow-rotating.svg" alt="Rotating snow report cards for Japanese ski resorts, updated every hour" width="640" />
+  </a>
+  <br />
+  <sub>Today's best snow in Japan, refreshed hourly. Modelled data from Open-Meteo.</sub>
+</p>
 
 ## Say hello
 
