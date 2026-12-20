@@ -13,7 +13,7 @@
 - 🔔 **[react-fcm-playground](https://github.com/tyalau/react-fcm-playground)** – a Firebase Cloud Messaging demo ([live](https://react-fcm-playground.web.app/)) that consumes the shared configs and workflows from engineering-hub.
 - 🌐 **[tyalau.github.io](https://tyalau.github.io/)** – my site, built with Next.js and Material UI, with content in Sanity.
 - ⚙️ **[.github](https://github.com/tyalau/.github)** – the reusable workflows, Claude rules and skills that my repos share.
-- 🏔️ **[snow-card](https://github.com/tyalau/snow-card)** – an hourly job that scores 16 Japanese ski resorts from Open-Meteo data and publishes animated SVG snow report cards (the one below is live).
+- 🏔️ **[snow-card](https://github.com/tyalau/snow-card)** – a scheduled job that scores 16 Japanese ski resorts from Open-Meteo data and publishes animated SVG snow report cards (the one below is live).
 
 ## How I work
 
@@ -46,10 +46,10 @@ Also: Radix UI, Storybook, Turborepo, Changesets, Claude Code.
 
 <p align="center">
   <a href="https://github.com/tyalau/snow-card">
-    <img src="https://tyalau.github.io/snow-card/snow-rotating.svg" alt="Rotating snow report cards for Japanese ski resorts, updated every hour" width="640" />
+    <img src="https://tyalau.github.io/snow-card/snow-rotating.svg" alt="Rotating snow report cards for Japanese ski resorts, updated every few hours" width="640" />
   </a>
   <br />
-  <sub>Today's best snow in Japan, refreshed hourly. Modelled data from Open-Meteo.</sub>
+  <sub>Today's best snow in Japan, refreshed every few hours. Modelled data from Open-Meteo.</sub>
 </p>
 
 ## Say hello
